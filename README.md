@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Juan Diego Castaño 👋</h1>
+<h1 align="center">Hi, I'm Juan Diego 👋</h1>
 
 <p align="center">
   <a href="https://github.com/Carde1941">
